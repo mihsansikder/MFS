@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body>
+    <div class="text-center">
+      <div class="mockup-phone h-190">
+        <div class="mockup-phone-camera"></div>
+        <div
+          class="mockup-phone-display text-white grid place-content-center bg-neutral-900"
+        >
+          <!-- Main Content Start -->
+
+          <div class="card bg-base-100 w-96 shadow-sm" id="loginPart">
+            <div class="card-body">
+              <div class="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                <div class="card-body">
+                  <fieldset class="fieldset">
+                    <label class="label">User ID</label>
+                    <input
+                      type="text"
+                      id="userId"
+                      class="input input-bordered w-full no-spinner"
+                      placeholder="User ID or Number"
+                    />
+                    <label class="label">Password</label>
+                    <input
+                      id="pin"
+                      type="password"
+                      class="input"
+                      placeholder="Password"
+                    />
+                    <div>
+                      <a class="link link-hover">Forgot password?</a>
+                    </div>
+                    <button class="btn btn-neutral mt-4" id="loginBtn">
+                      Login
+                    </button>
+                  </fieldset>
+                </div>
+              </div>
+              <div class="error hidden" id="error">
+                <div role="alert" class="alert alert-error">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-6 w-6 shrink-0 stroke-current"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"
+                    />
+                  </svg>
+                  <span>Error! Something Is Missing.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Second Page Starts -->
+          <div class="card bg-neutral text-neutral-content w-96 hidden" id="homePage">
+            <div class="card-body items-center text-center shadow-2xl">
+              <h2 class="card-title">E-Pay</h2>
+              <h2 class="text-2xl font-semibold" id="">
+                Available balance:
+                <span id="balance" class="text-3x font-bold">1000</span>
+              </h2>
+              <label class="label" for="number">Amount</label>
+              <input
+                type="text"
+                id="amount"
+                class="input input-bordered w-full no-spinner"
+                placeholder="Enter Amount"
+              />
+              <label class="label">Password</label>
+              <input
+                id="pinTwo"
+                type="password"
+                class="input"
+                placeholder="Password"
+              />
+              <div class="card-actions justify-end">
+                <button class="btn btn-primary" id="cashIn">Cash In</button>
+                <button class="btn btn-primary" id="cashOut">Cash Out</button>
+              </div>
+            </div>
+          </div>
+          <!-- Second Page Ends -->
+
+          <!-- Main Content End -->
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
